@@ -1,11 +1,11 @@
-# Trạng thái cơ bản: 
+# Trạng thái cơ bản:
 <img width="1651" height="811" alt="image" src="https://github.com/user-attachments/assets/0a171b28-2b47-4dea-b3ee-57db75a1abc5" />
 <img width="1435" height="510" alt="image" src="https://github.com/user-attachments/assets/08e02119-fea1-43a8-a23f-326d49313111" />
-=>Được nâng cấp bởi "@Trần Thế Hảo" 
+=>Được nâng cấp bởi "@Trần Thế Hảo"
 
 <img width="730" height="920" alt="image" src="https://github.com/user-attachments/assets/657edc52-b8c3-4c08-b0c1-791497aa84a7" />
 
-----
+---
 
 # 5Cs-R Closed-Loop Problem-Solving Engine
 
@@ -14,6 +14,7 @@ Kiến trúc hệ thống giải quyết vấn đề vòng kín (Closed-Loop), v
 ---
 
 ## 3D Spatial Layered Architecture
+
 Mô hình hóa kiến trúc đa tầng theo trục chiều sâu không gian 3D (thay thế biểu diễn phẳng 2D thông thường), làm rõ sự phân lớp và trục xuyên thấu qua từng nút xử lý.
 
 ### Biến thể 1: Phân tầng Không gian & Luồng Xuyên thấu
@@ -25,7 +26,10 @@ Mô hình hóa kiến trúc đa tầng theo trục chiều sâu không gian 3D (
 ---
 
 ## Text-Based Structural Blueprint & Specifications
+
 Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**, bóc tách chi tiết từng tầng, cơ chế liên kết và đặc tả kỹ thuật theo đúng trình tự vận hành của hệ thống:
+
+### Tổng quan & 4 Cơ chế Liên kết (SPEC-01 → SPEC-06)
 
 **SPEC-01 — Tổng quan Đặc tả Cấu trúc Nội bộ**
 <img width="665" height="856" alt="image" src="https://github.com/user-attachments/assets/49a03c3f-e506-4eab-b686-bca1481e0f18" />
@@ -45,6 +49,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 **SPEC-06 — Ma trận Tương tác giữa 4 Cơ chế Liên kết**
 <img width="642" height="432" alt="image" src="https://github.com/user-attachments/assets/0cdb1c76-e03b-4d2d-823d-862e29ddf077" />
 
+### Tầng L0 · Context (SPEC-07 → SPEC-10)
+
 **SPEC-07 — Đặc tả Tầng L0 · Context (Tổng quan)**
 <img width="667" height="777" alt="image" src="https://github.com/user-attachments/assets/d6b29284-0748-412b-aabf-ebc2e6293c9b" />
 
@@ -56,6 +62,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 
 **SPEC-10 — Đặc tả Tầng L0 · Đầu ra Bàn giao sang L1**
 <img width="641" height="411" alt="image" src="https://github.com/user-attachments/assets/2091a34c-667b-40eb-a454-9c718bd9376f" />
+
+### Tầng L1 · Adaptive & Routing (SPEC-11 → SPEC-15)
 
 **SPEC-11 — Đặc tả Tầng L1 · Adaptive & Routing (Tổng quan)**
 <img width="647" height="816" alt="image" src="https://github.com/user-attachments/assets/c5cad48a-595f-4442-8e2c-5be75b72a53d" />
@@ -71,6 +79,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 
 **SPEC-15 — Đặc tả Tầng L1 · Giao thức Chuyển giao sang L2**
 <img width="655" height="883" alt="image" src="https://github.com/user-attachments/assets/fe3da029-20ed-4c0d-af83-ba4e4aa6a81d" />
+
+### Tầng L2 · Problem-Solving (SPEC-16 → SPEC-22)
 
 **SPEC-16 — Đặc tả Tầng L2 · Problem-Solving (Tổng quan)**
 <img width="338" height="366" alt="image" src="https://github.com/user-attachments/assets/220524de-aaf5-4b0a-a629-9be4e7bee58d" />
@@ -93,6 +103,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 **SPEC-22 — Đặc tả Tầng L2 · Tín hiệu Bàn giao sang L3**
 <img width="390" height="210" alt="image" src="https://github.com/user-attachments/assets/ce6ee381-b73e-471e-8eef-aa1c897adbb1" />
 
+### Tầng L3 · Quality Control (SPEC-23 → SPEC-29)
+
 **SPEC-23 — Đặc tả Tầng L3 · Quality Control (Tổng quan)**
 <img width="703" height="838" alt="image" src="https://github.com/user-attachments/assets/5ac2ca6a-7bd4-4071-9ea1-e6c0377ab3ba" />
 
@@ -114,6 +126,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 **SPEC-29 — Đặc tả Tầng L3 · Phê duyệt Chuyển giao sang L4**
 <img width="667" height="811" alt="image" src="https://github.com/user-attachments/assets/11261e4b-628e-4283-ae35-81c8c8ff62d1" />
 
+### Tầng L4 · Deliverables (SPEC-30 → SPEC-35)
+
 **SPEC-30 — Đặc tả Tầng L4 · Deliverables (Tổng quan)**
 <img width="678" height="526" alt="image" src="https://github.com/user-attachments/assets/e7709669-f74d-4eb3-8678-716360c4191f" />
 
@@ -131,6 +145,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 
 **SPEC-35 — Đặc tả Tầng L4 · Phản hồi Vòng kín về L0 & L1**
 <img width="651" height="851" alt="image" src="https://github.com/user-attachments/assets/c73dc06b-51ab-4d9d-bf8f-5149b6b3ab59" />
+
+### Liên kết Nội bộ & Điều phối Đa tầng (SPEC-36 → SPEC-42)
 
 **SPEC-36 — Liên kết Nội bộ · Luồng Tái nhập L3 → L2**
 <img width="308" height="348" alt="image" src="https://github.com/user-attachments/assets/b4e6afde-0c9b-4e50-a890-f07a4bd68d9e" />
@@ -153,6 +169,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 **SPEC-42 — Liên kết Nội bộ · Bảng Điều phối Định tuyến Đa tầng**
 <img width="661" height="797" alt="image" src="https://github.com/user-attachments/assets/97cd22ff-4584-4853-8f26-b0b6bd366e5b" />
 
+### Kiến trúc Dữ liệu (SPEC-43 → SPEC-46)
+
 **SPEC-43 — Kiến trúc Dữ liệu · Lược đồ Ngữ cảnh & Trạng thái**
 <img width="660" height="867" alt="image" src="https://github.com/user-attachments/assets/f923afd0-f06c-4bfd-a507-347237603759" />
 
@@ -165,6 +183,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 **SPEC-46 — Kiến trúc Dữ liệu · Ràng buộc Toàn vẹn & Nhất quán**
 <img width="653" height="893" alt="image" src="https://github.com/user-attachments/assets/c6441db3-1db7-4e3d-9722-922cf347435c" />
 
+### Vận hành & Kiểm soát (SPEC-47 → SPEC-50)
+
 **SPEC-47 — Vận hành & Kiểm soát · Chiến lược Xử lý Ngoại lệ**
 <img width="647" height="842" alt="image" src="https://github.com/user-attachments/assets/70b6e91a-6060-441e-98c7-937bdf086ee0" />
 
@@ -176,6 +196,8 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 
 **SPEC-50 — Vận hành & Kiểm soát · Chỉ số Quan sát & Telemetry**
 <img width="605" height="422" alt="image" src="https://github.com/user-attachments/assets/270296e7-3a15-4017-bff7-8e9db41d285d" />
+
+### Kịch bản Vận hành (SPEC-51 → SPEC-57)
 
 **SPEC-51 — Kịch bản Vận hành · Luồng Chuẩn Không Lặp lại**
 <img width="667" height="840" alt="image" src="https://github.com/user-attachments/assets/23288a22-14db-4371-a46e-18d9e5521c3f" />
@@ -198,12 +220,25 @@ Chuỗi đặc tả cấu trúc nội bộ nối tiếp từ **Biến thể 2**,
 **SPEC-57 — Kịch bản Vận hành · Luồng Tự động Hóa & Khởi động Lại**
 <img width="665" height="505" alt="image" src="https://github.com/user-attachments/assets/60c0fede-4f3b-4b77-bc63-810997e80757" />
 
+### Tổng kết Kiến trúc (SPEC-58 → SPEC-59)
+
 **SPEC-58 — Tổng kết Kiến trúc · Ma trận Bao phủ Toàn hệ thống**
 <img width="320" height="368" alt="image" src="https://github.com/user-attachments/assets/f58f9be1-bf3b-46b8-9042-2f6898b5fd2f" />
 
 **SPEC-59 — Tổng kết Kiến trúc · Chuẩn Bàn giao & Điểm Neo Mở rộng**
 <img width="263" height="372" alt="image" src="https://github.com/user-attachments/assets/37092509-64c2-4d34-97ac-e772d2858301" />
 
+---
+
 ## Feedback Routing Architecture
 
 <img width="1835" height="1015" alt="image" src="https://github.com/user-attachments/assets/eb5387e8-3ea1-494d-a17b-187bfbeed429" />
+
+---
+
+> **5Cs-R Closed-Loop Problem-Solving Engine**  
+> **Pipeline:** `L0 Context` → `L1 Adaptive & Routing` → `L2 Problem-Solving` → `L3 Quality Control` → `L4 Deliverables`  
+> **Linkage:** **Bao chứa (Containment)** · **Phủ xuyên (Cross-Cutting)** · **Định tuyến (Routing)** · **Tái nhập (Re-entry)**  
+> **Spec Scope:** `SPEC-01` – `SPEC-59` | **License:** `MIT`  
+>
+> — **@Trần Thế Hảo** (`@haooah01`)
